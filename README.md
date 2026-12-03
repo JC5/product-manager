@@ -1,3 +1,7 @@
+> [!CAUTION]
+> This demonstrator app is EOL and no longer maintained. The code should work just fine, but the dependencies are no longer kept up-to-date and are not secure.
+
+
 # Product manager
 
 This is a fairly basic demonstration of what you can do with the [Firefly III](https://github.com/firefly-iii/firefly-iii/) **[API](https://api-docs.firefly-iii.org/)**.
